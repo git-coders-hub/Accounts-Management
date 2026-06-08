@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Create Account Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Create Account</h1>
+        
+        <p>Fill in the details below:</p>
+        
+        <form action ="CreatAccountServlet.do" method="post">
+            <table>
+                <tr>
+                    <td>Account Number:</td>
+                    <td><input type="text" name="id" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Account Type:</td>
+                    <td><input type="text" name="aType" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Balance:</td>
+                    <td><input type="text" name="balance" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" name="name" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Surname:</td>
+                    <td><input type="text" name="surname" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Cell Number:</td>
+                    <td><input type="text" name="cell1" required=""/></td>
+                </tr>
+                <tr>
+                    <td>Home Number:</td>
+                    <td><input type="text" name="cell2" required=""/></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><input type="submit" value="CREATE"/></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

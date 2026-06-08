@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Find Account Holder Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Find Account Holder</h1>
+        
+        <p>Enter the name and surname of the client whose account you want to view.</p>
+        
+        <form action='FindAccountHolderServlet.do' method='post'>
+            <table>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type='text' name='name' required=''/></td>
+                </tr>
+                <tr>
+                    <td>Surname:</td>
+                    <td><input type='text' name='surname' required=''/></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><input type='submit' value='FIND'/></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
